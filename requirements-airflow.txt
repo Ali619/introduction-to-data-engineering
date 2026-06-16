@@ -1,0 +1,8 @@
+confluent-kafka
+Faker
+pandas
+psycopg2-binary
+pyarrow
+boto3
+duckdb
+python-dotenv
